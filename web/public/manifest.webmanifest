@@ -1,0 +1,11 @@
+{
+  "name": "Aksa - Action, Streaks, Social",
+  "short_name": "Aksa",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fefefe",
+  "theme_color": "#18181b",
+  "icons": [
+    { "src": "/assets/app-icons/preview-classic.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

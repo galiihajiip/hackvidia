@@ -1,0 +1,166 @@
+@import 'tailwindcss';
+
+/*
+ * Design tokens recovered 1:1 from the native app's theme module
+ * (lightTheme / darkTheme in main.jsbundle). This file is the single source of truth.
+ */
+
+@font-face {
+  font-family: 'Geist';
+  src: url('/assets/fonts/Geist-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Geist';
+  src: url('/assets/fonts/Geist-Medium.ttf') format('truetype');
+  font-weight: 500 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Geist Mono';
+  src: url('/assets/fonts/GeistMono-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-display: swap;
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --background: #fefefe;
+  --foreground: #18181b;
+  --card: #fefefe;
+  --muted: #f3f3f3;
+  --muted-foreground: #737373;
+  --border: #e5e5e5;
+  --primary: #18181b;
+  --primary-foreground: #ffffff;
+  --secondary: #f3f3f3;
+  --secondary-foreground: #18181b;
+  --destructive: hsla(0, 68%, 51%, 1);
+  --destructive-foreground: #ffffff;
+  --accent: #f3f3f3;
+  --flame: #e86316;
+  --flame-inner: #ffc83d;
+  --liked: #f43f5e;
+  --bubble-mine: #e6e6e8;
+  --bubble-others: #f3f3f4;
+  --card-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+  --dock-bg: rgba(254, 254, 254, 0.82);
+  color-scheme: light;
+}
+
+.dark {
+  --background: #000000;
+  --foreground: #f4f4f5;
+  --card: #141416;
+  --muted: rgba(255, 255, 255, 0.06);
+  --muted-foreground: #a1a1aa;
+  --border: rgba(255, 255, 255, 0.08);
+  --primary: #f4f4f5;
+  --primary-foreground: #000000;
+  --secondary: rgba(255, 255, 255, 0.08);
+  --secondary-foreground: #f4f4f5;
+  --accent: rgba(255, 255, 255, 0.08);
+  --bubble-mine: #3a3a3c;
+  --bubble-others: #262628;
+  --card-shadow: 0 10px 30px rgba(0, 0, 0, 0.28);
+  --dock-bg: rgba(20, 20, 22, 0.82);
+  color-scheme: dark;
+}
+
+@theme inline {
+  --font-sans: 'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'Geist Mono', Menlo, monospace;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-accent: var(--accent);
+  --color-flame: var(--flame);
+  --color-flame-inner: var(--flame-inner);
+  --color-liked: var(--liked);
+  --color-bubble-mine: var(--bubble-mine);
+  --color-bubble-others: var(--bubble-others);
+
+  /* radii: full 9999, sheetTop 32, card 24, tile 20, bubble 18, lg 12, md 8, sm 4 */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-bubble: 18px;
+  --radius-tile: 20px;
+  --radius-card: 24px;
+  --radius-sheet: 32px;
+
+  /* typography: headline 24/500, title 23/500, body 15/400, caption 13/400 */
+  --text-headline: 24px;
+  --text-headline--line-height: 30px;
+  --text-title: 23px;
+  --text-title--line-height: 28px;
+  --text-body: 15px;
+  --text-body--line-height: 21px;
+  --text-caption: 13px;
+  --text-caption--line-height: 17px;
+
+  --shadow-card: var(--card-shadow);
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+  }
+  body {
+    background: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+    font-size: 15px;
+    -webkit-font-smoothing: antialiased;
+    -webkit-tap-highlight-color: transparent;
+  }
+  button {
+    cursor: pointer;
+  }
+}
+
+@utility tab-mask {
+  background-color: currentColor;
+  mask-size: contain;
+  mask-repeat: no-repeat;
+  mask-position: center;
+}
+
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@utility pb-safe {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+@utility grain {
+  background-image: url('/assets/textures/grain.png');
+  background-size: 200px;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(0.3em); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}

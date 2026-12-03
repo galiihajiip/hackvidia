@@ -1,0 +1,566 @@
+[
+ {
+  "text": "Hackathon Prep",
+  "description": "Rapid prototyping, feature execution sprints, and MVP delivery.",
+  "gradient": "linear-gradient(135deg, #0ea5e9, #38bdf8, #e0f2fe)",
+  "category": "Goal"
+ },
+ {
+  "text": "Case Competition Prep",
+  "description": "Structured business problem solving, financial logic, and strategic recommendations.",
+  "gradient": "linear-gradient(135deg, #8b5cf6, #c084fc, #ede9fe)",
+  "category": "Goal"
+ },
+ {
+  "text": "Olympiad Prep",
+  "description": "Rigorous problem sets, theoretical derivations, and error autopsies.",
+  "gradient": "linear-gradient(135deg, #10b981, #34d399, #ecfccb)",
+  "category": "Goal"
+ },
+ {
+  "text": "Thesis Writing",
+  "description": "Literature review synthesis, methodology drafting, and continuous academic output.",
+  "gradient": "linear-gradient(135deg, #f59e0b, #fbbf24, #fef3c7)",
+  "category": "Goal"
+ },
+ {
+  "text": "Final Project",
+  "description": "End to end project milestones, system implementation, and deliverable defense.",
+  "gradient": "linear-gradient(135deg, #f43f5e, #fb7185, #ffe4e6)",
+  "category": "Goal"
+ },
+ {
+  "text": "English Certification Score",
+  "description": "Timed section practice, vocabulary retention, and academic fluency building.",
+  "gradient": "linear-gradient(135deg, #6366f1, #818cf8, #e0e7ff)",
+  "category": "Goal"
+ },
+ {
+  "text": "Scholarship Application",
+  "description": "Compelling essay drafting, credential gathering, and personal statement refinement.",
+  "gradient": "linear-gradient(135deg, #06b6d4, #22d3ee, #cffafe)",
+  "category": "Goal"
+ },
+ {
+  "text": "Debate Skills",
+  "description": "Motion deconstruction, persuasive argumentation, and sharp counter arguments.",
+  "gradient": "linear-gradient(135deg, #84cc16, #a3e635, #ecfccb)",
+  "category": "Goal"
+ },
+ {
+  "text": "Research Writing",
+  "description": "Peer reviewed literature annotation, empirical synthesis, and publication prep.",
+  "gradient": "linear-gradient(135deg, #ec4899, #f472b6, #fce7f3)",
+  "category": "Goal"
+ },
+ {
+  "text": "Startup Pitch Deck",
+  "description": "Traction narrative, market sizing calculations, and clean visual storytelling.",
+  "gradient": "linear-gradient(135deg, #f97316, #fb923c, #ffedd5)",
+  "category": "Goal"
+ },
+ {
+  "text": "Business Case Writing",
+  "description": "Quantitative analysis, market sizing models, and decision memos.",
+  "gradient": "linear-gradient(135deg, #0ea5e9, #38bdf8, #e0f2fe)",
+  "category": "Goal"
+ },
+ {
+  "text": "Portfolio Building",
+  "description": "Tangible public work samples, case studies, and live production deployments.",
+  "gradient": "linear-gradient(135deg, #8b5cf6, #c084fc, #ede9fe)",
+  "category": "Goal"
+ },
+ {
+  "text": "Running",
+  "description": "Aerobic endurance building, pacing consistency, and daily cardiovascular momentum.",
+  "gradient": "linear-gradient(135deg, #10b981, #34d399, #ecfccb)",
+  "category": "Goal"
+ },
+ {
+  "text": "Marathon Training",
+  "description": "High volume mileage blocks, lactate threshold conditioning, and pacing splits.",
+  "gradient": "linear-gradient(135deg, #f59e0b, #fbbf24, #fef3c7)",
+  "category": "Goal"
+ },
+ {
+  "text": "Strength Training",
+  "description": "Progressive overload, compound movements, and musculoskeletal conditioning.",
+  "gradient": "linear-gradient(135deg, #f43f5e, #fb7185, #ffe4e6)",
+  "category": "Goal"
+ },
+ {
+  "text": "Walking Steps",
+  "description": "Non exercise physical activity, steady state mobility, and active daily steps.",
+  "gradient": "linear-gradient(135deg, #6366f1, #818cf8, #e0e7ff)",
+  "category": "Goal"
+ },
+ {
+  "text": "Weight Loss",
+  "description": "Caloric deficit consistency, clean whole food fuel, and metabolic conditioning.",
+  "gradient": "linear-gradient(135deg, #06b6d4, #22d3ee, #cffafe)",
+  "category": "Goal"
+ },
+ {
+  "text": "Weight Gain",
+  "description": "Nutritious caloric surplus, protein threshold tracking, and hypertrophy stimuli.",
+  "gradient": "linear-gradient(135deg, #84cc16, #a3e635, #ecfccb)",
+  "category": "Goal"
+ },
+ {
+  "text": "Yoga",
+  "description": "Asana flow transitions, joint mobility expansion, and breath regulation.",
+  "gradient": "linear-gradient(135deg, #ec4899, #f472b6, #fce7f3)",
+  "category": "Goal"
+ },
+ {
+  "text": "Swimming",
+  "description": "Stroke mechanics refinement, breath timing discipline, and low impact cardio.",
+  "gradient": "linear-gradient(135deg, #f97316, #fb923c, #ffedd5)",
+  "category": "Goal"
+ },
+ {
+  "text": "Cycling",
+  "description": "Cadence maintenance, leg endurance development, and open road conditioning.",
+  "gradient": "linear-gradient(135deg, #0ea5e9, #38bdf8, #e0f2fe)",
+  "category": "Goal"
+ },
+ {
+  "text": "Push Ups",
+  "description": "Calisthenic chest volume, core stability lock, and daily bodyweight power.",
+  "gradient": "linear-gradient(135deg, #8b5cf6, #c084fc, #ede9fe)",
+  "category": "Goal"
+ },
+ {
+  "text": "Pull Ups",
+  "description": "Strict vertical pulling power, grip endurance, and lat activation discipline.",
+  "gradient": "linear-gradient(135deg, #10b981, #34d399, #ecfccb)",
+  "category": "Goal"
+ },
+ {
+  "text": "Boxing",
+  "description": "Striking combinations, defensive head movement, and high intensity interval rounds.",
+  "gradient": "linear-gradient(135deg, #f59e0b, #fbbf24, #fef3c7)",
+  "category": "Goal"
+ },
+ {
+  "text": "Study Hours",
+  "description": "Unbroken cognitive immersion, academic concept synthesis, and note revision.",
+  "gradient": "linear-gradient(135deg, #f43f5e, #fb7185, #ffe4e6)",
+  "category": "Goal"
+ },
+ {
+  "text": "Reading Books",
+  "description": "Daily chapter comprehension, author thesis critique, and intellectual intake.",
+  "gradient": "linear-gradient(135deg, #6366f1, #818cf8, #e0e7ff)",
+  "category": "Goal"
+ },
+ {
+  "text": "Foreign Language Learning",
+  "description": "Audio comprehension immersion, spaced repetition vocab, and grammar mastery.",
+  "gradient": "linear-gradient(135deg, #06b6d4, #22d3ee, #cffafe)",
+  "category": "Goal"
+ },
+ {
+  "text": "Screen Time Reduction",
+  "description": "Dopamine resets, phone boundary enforcement, and real world presence.",
+  "gradient": "linear-gradient(135deg, #84cc16, #a3e635, #ecfccb)",
+  "category": "Goal"
+ },
+ {
+  "text": "Vocabulary Building",
+  "description": "Lexical expansion, contextual usage sentences, and long term word recall.",
+  "gradient": "linear-gradient(135deg, #ec4899, #f472b6, #fce7f3)",
+  "category": "Goal"
+ },
+ {
+  "text": "Memorization Training",
+  "description": "Mnemonic palaces, associative recall pegs, and spaced repetition retrieval.",
+  "gradient": "linear-gradient(135deg, #f97316, #fb923c, #ffedd5)",
+  "category": "Goal"
+ },
+ {
+  "text": "Note Taking",
+  "description": "Zettelkasten atomic cards, lecture distillation, and progressive summarization.",
+  "gradient": "linear-gradient(135deg, #0ea5e9, #38bdf8, #e0f2fe)",
+  "category": "Goal"
+ },
+ {
+  "text": "Exam Preparation",
+  "description": "Timed question mocks, high yield formula drills, and mistake classification.",
+  "gradient": "linear-gradient(135deg, #8b5cf6, #c084fc, #ede9fe)",
+  "category": "Goal"
+ },
+ {
+  "text": "Graphic Design",
+  "description": "Visual hierarchy principles, layout balance, typography pairings, and vector crafting.",
+  "gradient": "linear-gradient(135deg, #10b981, #34d399, #ecfccb)",
+  "category": "Goal"
+ },
+ {
+  "text": "Video Editing",
+  "description": "Pacing cuts, audio equalization, motion transitions, and color grading passes.",
+  "gradient": "linear-gradient(135deg, #f59e0b, #fbbf24, #fef3c7)",
+  "category": "Goal"
+ },
+ {
+  "text": "Photography",
+  "description": "Manual camera exposure, rule of thirds composition, and RAW image processing.",
+  "gradient": "linear-gradient(135deg, #f43f5e, #fb7185, #ffe4e6)",
+  "category": "Goal"
+ },
+ {
+  "text": "Content Creation",
+  "description": "Hook optimization, high retention storytelling, and multi platform creative output.",
+  "gradient": "linear-gradient(135deg, #6366f1, #818cf8, #e0e7ff)",
+  "category": "Goal"
+ },
+ {
+  "text": "Guitar",
+  "description": "Fretboard agility drills, rhythmic timing lock, and clean chord transitions.",
+  "gradient": "linear-gradient(135deg, #06b6d4, #22d3ee, #cffafe)",
+  "category": "Goal"
+ },
+ {
+  "text": "Piano",
+  "description": "Bimanual coordination, dynamic touch control, and score sight reading.",
+  "gradient": "linear-gradient(135deg, #84cc16, #a3e635, #ecfccb)",
+  "category": "Goal"
+ },
+ {
+  "text": "Singing",
+  "description": "Diaphragmatic breath support, pitch accuracy, and vocal resonance conditioning.",
+  "gradient": "linear-gradient(135deg, #ec4899, #f472b6, #fce7f3)",
+  "category": "Goal"
+ },
+ {
+  "text": "Writing",
+  "description": "Narrative voice development, prose clarity, and steady daily manuscript output.",
+  "gradient": "linear-gradient(135deg, #f97316, #fb923c, #ffedd5)",
+  "category": "Goal"
+ },
+ {
+  "text": "Blogging",
+  "description": "Compelling editorial writing, SEO keyword alignment, and long form thought leadership.",
+  "gradient": "linear-gradient(135deg, #0ea5e9, #38bdf8, #e0f2fe)",
+  "category": "Goal"
+ },
+ {
+  "text": "Podcasting",
+  "description": "Episode outline structuring, voice audio mastering, and conversational interviews.",
+  "gradient": "linear-gradient(135deg, #8b5cf6, #c084fc, #ede9fe)",
+  "category": "Goal"
+ },
+ {
+  "text": "Drawing",
+  "description": "Line weight mastery, spatial perspective drafting, and visual anatomy sketching.",
+  "gradient": "linear-gradient(135deg, #10b981, #34d399, #ecfccb)",
+  "category": "Goal"
+ },
+ {
+  "text": "Public Speaking",
+  "description": "Vocal projection, speech pacing, nonverbal presence, and stage confidence.",
+  "gradient": "linear-gradient(135deg, #f59e0b, #fbbf24, #fef3c7)",
+  "category": "Goal"
+ },
+ {
+  "text": "Coding Skills",
+  "description": "Data structure algorithms, clean architectural patterns, and production debugging.",
+  "gradient": "linear-gradient(135deg, #f43f5e, #fb7185, #ffe4e6)",
+  "category": "Goal"
+ },
+ {
+  "text": "Data Analysis Skills",
+  "description": "SQL transformation pipelines, exploratory data visualization, and statistical proofs.",
+  "gradient": "linear-gradient(135deg, #6366f1, #818cf8, #e0e7ff)",
+  "category": "Goal"
+ },
+ {
+  "text": "Copywriting",
+  "description": "High converting hooks, sales psychology frameworks, and concise call to actions.",
+  "gradient": "linear-gradient(135deg, #06b6d4, #22d3ee, #cffafe)",
+  "category": "Goal"
+ },
+ {
+  "text": "Saving Money",
+  "description": "Conscious capital allocation, impulse buy elimination, and net worth compounding.",
+  "gradient": "linear-gradient(135deg, #84cc16, #a3e635, #ecfccb)",
+  "category": "Goal"
+ },
+ {
+  "text": "Expense Tracking",
+  "description": "Granular cashflow ledgering, discretionary audit, and daily balance reconciliation.",
+  "gradient": "linear-gradient(135deg, #ec4899, #f472b6, #fce7f3)",
+  "category": "Goal"
+ },
+ {
+  "text": "Freelance Work",
+  "description": "Client deliverable execution, scope boundary management, and invoice pipeline.",
+  "gradient": "linear-gradient(135deg, #f97316, #fb923c, #ffedd5)",
+  "category": "Goal"
+ },
+ {
+  "text": "Online Selling",
+  "description": "Product listing optimization, customer inquiry resolution, and fulfillment speed.",
+  "gradient": "linear-gradient(135deg, #0ea5e9, #38bdf8, #e0f2fe)",
+  "category": "Goal"
+ },
+ {
+  "text": "Investing",
+  "description": "Asset allocation research, fundamental equity analysis, and dollar cost averaging.",
+  "gradient": "linear-gradient(135deg, #8b5cf6, #c084fc, #ede9fe)",
+  "category": "Goal"
+ },
+ {
+  "text": "Budgeting",
+  "description": "Zero based budgeting categories, spending limits, and financial runway monitoring.",
+  "gradient": "linear-gradient(135deg, #10b981, #34d399, #ecfccb)",
+  "category": "Goal"
+ },
+ {
+  "text": "Debt Payoff",
+  "description": "Debt avalanche schedules, principal payment acceleration, and interest reduction.",
+  "gradient": "linear-gradient(135deg, #f59e0b, #fbbf24, #fef3c7)",
+  "category": "Goal"
+ },
+ {
+  "text": "Emergency Fund",
+  "description": "Liquid reserve accumulation, automated capital transfers, and rainy day security.",
+  "gradient": "linear-gradient(135deg, #f43f5e, #fb7185, #ffe4e6)",
+  "category": "Goal"
+ },
+ {
+  "text": "Job Applications",
+  "description": "Targeted company research, tailored application submissions, and pipeline follow ups.",
+  "gradient": "linear-gradient(135deg, #6366f1, #818cf8, #e0e7ff)",
+  "category": "Goal"
+ },
+ {
+  "text": "Internship Applications",
+  "description": "Early career outreach, cover letter personalization, and portfolio submissions.",
+  "gradient": "linear-gradient(135deg, #06b6d4, #22d3ee, #cffafe)",
+  "category": "Goal"
+ },
+ {
+  "text": "Networking",
+  "description": "High value peer introductions, mentor coffee chats, and reciprocity relationships.",
+  "gradient": "linear-gradient(135deg, #84cc16, #a3e635, #ecfccb)",
+  "category": "Goal"
+ },
+ {
+  "text": "Resume Building",
+  "description": "Action verb optimization, quantifiable metric additions, and ATS formatting passes.",
+  "gradient": "linear-gradient(135deg, #ec4899, #f472b6, #fce7f3)",
+  "category": "Goal"
+ },
+ {
+  "text": "LinkedIn Growth",
+  "description": "Thoughtful industry commentary, network expansion, and professional reach.",
+  "gradient": "linear-gradient(135deg, #f97316, #fb923c, #ffedd5)",
+  "category": "Goal"
+ },
+ {
+  "text": "Interview Preparation",
+  "description": "Behavioral STAR stories, technical case answers, and confident verbal delivery.",
+  "gradient": "linear-gradient(135deg, #0ea5e9, #38bdf8, #e0f2fe)",
+  "category": "Goal"
+ },
+ {
+  "text": "Leadership Training",
+  "description": "Decisive delegation, team alignment clarity, and active mentorship practices.",
+  "gradient": "linear-gradient(135deg, #8b5cf6, #c084fc, #ede9fe)",
+  "category": "Goal"
+ },
+ {
+  "text": "Time Management",
+  "description": "Timeboxing schedules, Pomodoro focus rhythms, and evening retrospective audits.",
+  "gradient": "linear-gradient(135deg, #10b981, #34d399, #ecfccb)",
+  "category": "Goal"
+ },
+ {
+  "text": "Meal Prep",
+  "description": "Macro balanced batch cooking, clean grocery shopping, and portion packaging.",
+  "gradient": "linear-gradient(135deg, #f59e0b, #fbbf24, #fef3c7)",
+  "category": "Goal"
+ },
+ {
+  "text": "Home Organization",
+  "description": "Room decluttering protocols, minimalist surface clearing, and item categorizing.",
+  "gradient": "linear-gradient(135deg, #f43f5e, #fb7185, #ffe4e6)",
+  "category": "Goal"
+ },
+ {
+  "text": "Sleep Quality",
+  "description": "Circadian rhythm alignment, blue light minimization, and sleep hygiene.",
+  "gradient": "linear-gradient(135deg, #6366f1, #818cf8, #e0e7ff)",
+  "category": "Goal"
+ },
+ {
+  "text": "Water Intake",
+  "description": "Steady daily hydration targets, mineral balance, and cellular energy support.",
+  "gradient": "linear-gradient(135deg, #06b6d4, #22d3ee, #cffafe)",
+  "category": "Goal"
+ },
+ {
+  "text": "Journaling",
+  "description": "Cognitive brain dumping, emotional regulation synthesis, and introspective logs.",
+  "gradient": "linear-gradient(135deg, #84cc16, #a3e635, #ecfccb)",
+  "category": "Goal"
+ },
+ {
+  "text": "Gratitude Journaling",
+  "description": "Appreciative reframing, positive psychology anchors, and perspective elevation.",
+  "gradient": "linear-gradient(135deg, #ec4899, #f472b6, #fce7f3)",
+  "category": "Goal"
+ },
+ {
+  "text": "Meditation",
+  "description": "Vipassana breath focus, thought non reactivity, and neurological stillness.",
+  "gradient": "linear-gradient(135deg, #f97316, #fb923c, #ffedd5)",
+  "category": "Goal"
+ },
+ {
+  "text": "Digital Detox",
+  "description": "App notifications silenced, tactile presence cultivation, and sensory quiet.",
+  "gradient": "linear-gradient(135deg, #0ea5e9, #38bdf8, #e0f2fe)",
+  "category": "Goal"
+ },
+ {
+  "text": "Cooking",
+  "description": "Culinary knife skills, flavor profile balancing, and homemade nutrition mastery.",
+  "gradient": "linear-gradient(135deg, #8b5cf6, #c084fc, #ede9fe)",
+  "category": "Goal"
+ },
+ {
+  "text": "Personal Branding",
+  "description": "Value positioning clarity, authentic reputation curation, and audience resonance.",
+  "gradient": "linear-gradient(135deg, #10b981, #34d399, #ecfccb)",
+  "category": "Goal"
+ },
+ {
+  "text": "Social Media Growth",
+  "description": "Educational carousels, algorithmic distribution study, and audience engagement.",
+  "gradient": "linear-gradient(135deg, #f59e0b, #fbbf24, #fef3c7)",
+  "category": "Goal"
+ },
+ {
+  "text": "Fashion Styling",
+  "description": "Color palette harmony, silhouette proportions, and intentional capsule dressing.",
+  "gradient": "linear-gradient(135deg, #f43f5e, #fb7185, #ffe4e6)",
+  "category": "Goal"
+ },
+ {
+  "text": "Interior Styling",
+  "description": "Functional room lighting, warm texture layering, and minimalist room aesthetics.",
+  "gradient": "linear-gradient(135deg, #6366f1, #818cf8, #e0e7ff)",
+  "category": "Goal"
+ },
+ {
+  "text": "Football Training",
+  "description": "Dribbling first touch control, passing precision drills, and tactical agility.",
+  "gradient": "linear-gradient(135deg, #06b6d4, #22d3ee, #cffafe)",
+  "category": "Goal"
+ },
+ {
+  "text": "Basketball Training",
+  "description": "Shooting form repeatability, crossover ball handling, and free throw consistency.",
+  "gradient": "linear-gradient(135deg, #84cc16, #a3e635, #ecfccb)",
+  "category": "Goal"
+ },
+ {
+  "text": "Badminton Training",
+  "description": "Wrist snap power, rapid court shadow footwork, and overhead smash accuracy.",
+  "gradient": "linear-gradient(135deg, #ec4899, #f472b6, #fce7f3)",
+  "category": "Goal"
+ },
+ {
+  "text": "Volleyball Training",
+  "description": "Float serve precision, platform passing stability, and vertical spike timing.",
+  "gradient": "linear-gradient(135deg, #f97316, #fb923c, #ffedd5)",
+  "category": "Goal"
+ },
+ {
+  "text": "Chess",
+  "description": "Calculation depth exercises, opening principles, and endgame pawn conversion.",
+  "gradient": "linear-gradient(135deg, #0ea5e9, #38bdf8, #e0f2fe)",
+  "category": "Goal"
+ },
+ {
+  "text": "Dancing",
+  "description": "Choreography memory retention, rhythm synchronization, and expressive movement.",
+  "gradient": "linear-gradient(135deg, #8b5cf6, #c084fc, #ede9fe)",
+  "category": "Goal"
+ },
+ {
+  "text": "Martial Arts",
+  "description": "Precision striking form, stance stability, sparring defense, and discipline.",
+  "gradient": "linear-gradient(135deg, #10b981, #34d399, #ecfccb)",
+  "category": "Goal"
+ },
+ {
+  "text": "Driving Lessons",
+  "description": "Vehicle lane positioning, mirror check discipline, and smooth parallel parking.",
+  "gradient": "linear-gradient(135deg, #f59e0b, #fbbf24, #fef3c7)",
+  "category": "Goal"
+ },
+ {
+  "text": "Confidence Building",
+  "description": "Overcoming fear thresholds, assertive self expression, and posture elevation.",
+  "gradient": "linear-gradient(135deg, #f43f5e, #fb7185, #ffe4e6)",
+  "category": "Goal"
+ },
+ {
+  "text": "Stress Management",
+  "description": "Physiological sigh breathing, cognitive reframing, and parasympathetic recovery.",
+  "gradient": "linear-gradient(135deg, #6366f1, #818cf8, #e0e7ff)",
+  "category": "Goal"
+ },
+ {
+  "text": "Focus Training",
+  "description": "Single task mono ideal focus, distraction removal, and cognitive deep state.",
+  "gradient": "linear-gradient(135deg, #06b6d4, #22d3ee, #cffafe)",
+  "category": "Goal"
+ },
+ {
+  "text": "Consistency Challenge",
+  "description": "Unbroken habit chain adherence, non negotiable discipline, and streak execution.",
+  "gradient": "linear-gradient(135deg, #84cc16, #a3e635, #ecfccb)",
+  "category": "Goal"
+ },
+ {
+  "text": "Morning Routine",
+  "description": "Hydration priming, physical movement initiation, and mindful day setup.",
+  "gradient": "linear-gradient(135deg, #ec4899, #f472b6, #fce7f3)",
+  "category": "Goal"
+ },
+ {
+  "text": "Productivity System",
+  "description": "Inbox zero sweeps, high priority task clearance, and evening closing routines.",
+  "gradient": "linear-gradient(135deg, #f97316, #fb923c, #ffedd5)",
+  "category": "Goal"
+ },
+ {
+  "text": "Goal Setting",
+  "description": "SMART objective decomposition, milestone criteria tracking, and target visualization.",
+  "gradient": "linear-gradient(135deg, #0ea5e9, #38bdf8, #e0f2fe)",
+  "category": "Goal"
+ },
+ {
+  "text": "Self Discipline",
+  "description": "Delayed gratification resistance, discomfort tolerance, and willpower execution.",
+  "gradient": "linear-gradient(135deg, #8b5cf6, #c084fc, #ede9fe)",
+  "category": "Goal"
+ },
+ {
+  "text": "Negotiation Skills",
+  "description": "BATNA analysis, mutual value trade offs, and persuasive deal structuring.",
+  "gradient": "linear-gradient(135deg, #10b981, #34d399, #ecfccb)",
+  "category": "Goal"
+ },
+ {
+  "text": "Communication Skills",
+  "description": "Active listening pauses, nonverbal congruence, and concise message delivery.",
+  "gradient": "linear-gradient(135deg, #f59e0b, #fbbf24, #fef3c7)",
+  "category": "Goal"
+ }
+]
