@@ -1,0 +1,52 @@
+# Aksa — full stack: PostgreSQL + API (migrations + demo seed on start) + web (nginx).
+#   cp .env.example .env   # set secrets
+#   docker compose up -d --build
+#   open http://localhost:${WEB_PORT:-8080}
+
+services:
+  db:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-aksa}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-aksa}
+      POSTGRES_DB: ${POSTGRES_DB:-aksa}
+    volumes:
+      - db-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U ${POSTGRES_USER:-aksa} -d ${POSTGRES_DB:-aksa}']
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    # Exposed on localhost only, so the team can run the API/web with `npm run dev`.
+    ports:
+      - '127.0.0.1:${DB_PORT:-5432}:5432'
+
+  api:
+    build: ./api
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgres://${POSTGRES_USER:-aksa}:${POSTGRES_PASSWORD:-aksa}@db:5432/${POSTGRES_DB:-aksa}
+      JWT_SECRET: ${JWT_SECRET:?set JWT_SECRET in .env}
+      DEMO_PASSWORD: ${DEMO_PASSWORD:-aksa-demo}
+      SEED_DEMO: ${SEED_DEMO:-true}
+      COOKIE_SECURE: ${COOKIE_SECURE:-false}
+      APP_TIMEZONE: ${APP_TIMEZONE:-Asia/Jakarta}
+    volumes:
+      - uploads:/data/uploads
+
+  web:
+    build: ./web
+    restart: unless-stopped
+    depends_on:
+      api:
+        condition: service_healthy
+    ports:
+      - '${WEB_PORT:-8080}:80'
+
+volumes:
+  db-data:
+  uploads:
